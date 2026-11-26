@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview — Indonesia at a glance · IndoStat</title>
+<meta name="description" content="IndoStat — Indonesia's numbers in one place: population, GDP, inflation, unemployment, trade, provinces, prices. Real figures with sources, charts and tables that work offline.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e7c7b'/%3E%3Ctext x='16' y='22' font-size='16' font-family='sans-serif' font-weight='bold' fill='white' text-anchor='middle'%3EIS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/overview" aria-label="IndoStat home">
+      <span class="brand-mark" aria-hidden="true">IS</span>
+      <span>
+        <span class="brand-name">IndoStat</span><br>
+        <span class="brand-tag">Portal Statistik Indonesia</span>
+      </span>
+    </a>
+    <div class="header-search">
+      <label class="visually-hidden" for="quick-search" style="position:absolute;left:-9999px">Search a province</label>
+      <input id="quick-search" type="search" placeholder="Search a province… (Enter)" autocomplete="off">
+    </div>
+  </div>
+  <nav class="main-nav" aria-label="Sections">
+    <div class="nav-inner">
+      <a class="nav-link" data-route="overview" href="#/overview">Overview</a>
+      <a class="nav-link" data-route="population" href="#/population">Population</a>
+      <a class="nav-link" data-route="economy" href="#/economy">Economy</a>
+      <a class="nav-link" data-route="trade" href="#/trade">Trade</a>
+      <a class="nav-link" data-route="regions" href="#/regions">Regions</a>
+      <a class="nav-link" data-route="labour" href="#/labour">Labour</a>
+      <a class="nav-link" data-route="prices" href="#/prices">Prices</a>
+    </div>
+  </nav>
+</header>
+
+<main class="page">
+  <div class="page-head">
+    <h1 id="page-title">Overview — Indonesia at a glance</h1>
+    <p class="lede" id="page-lede">Indonesia's key numbers in one place — population, the economy, trade, work and prices — with the source and year on every figure.</p>
+    <p class="updated">Last updated <strong id="updated-date">26 November 2026</strong> · Data: Statistics Indonesia (BPS), Bank Indonesia, Ministry of Finance</p>
+  </div>
+
+  <!-- ============ OVERVIEW ============ -->
+  <section class="page-section" id="section-overview" aria-label="Overview">
+    <div class="hero">
+      <div>
+        <h2>281.6 million people. The world's 4th most populous country — and Southeast Asia's largest economy.</h2>
+        <p>Indonesia grew 5.03% in 2024, kept inflation at 1.57%, and ran its fifth straight annual trade surplus. This portal gathers the figures behind those headlines, province by province.</p>
+      </div>
+      <div class="hero-stat">
+        <div class="big">US$1.40tr</div>
+        <div class="cap">Nominal GDP, 2024<br>16th largest economy in the world</div>
+      </div>
+    </div>
+
+    <div class="kpi-grid" id="kpi-grid" aria-label="Key indicators"></div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Real GDP growth, 2015–2024</h3>
+        <p class="card-sub">Annual change in real GDP, percent. The 2020 dip is the COVID-19 recession; growth has held above 5% since 2022.</p>
+        <canvas id="chart-gdp-growth-overview" data-height="260" role="img" aria-label="Line chart of real GDP growth 2015 to 2024, from 4.88 percent to 5.03 percent, with a dip to minus 2.07 percent in 2020"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), national accounts 2024.</p>
+      </div>
+      <div class="card">
+        <h3>Population, 2015–2024</h3>
+        <p class="card-sub">Total population in millions. Growth has slowed to 0.82% a year as fertility falls toward replacement level.</p>
+        <canvas id="chart-population-overview" data-height="260" role="img" aria-label="Bar chart of population rising from 255.6 million in 2015 to 281.6 million in 2024"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), population projections and 2020 census.</p>
+      </div>
+    </div>
+
+    <div class="grid-2-1">
+      <div class="card">
+        <h3>What drives the economy?</h3>
+        <p class="card-sub">Share of GDP by sector, 2024. Manufacturing is the largest single sector; services together are more than half of output.</p>
+        <canvas id="chart-sectors" data-height="260" role="img" aria-label="Donut chart of GDP by sector, manufacturing largest at 18.9 percent"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), GDP by industry 2024.</p>
+      </div>
+      <div class="card">
+        <h3>At a glance</h3>
+        <p class="card-sub">The numbers people ask for first.</p>
+        <div class="fact-grid" style="grid-template-columns:1fr;gap:10px">
+          <div class="fact-card"><div class="fact-value">17,508</div><div class="fact-label">Islands</div><div class="fact-source">BPS, 2024</div></div>
+          <div class="fact-card"><div class="fact-value">38</div><div class="fact-label">Provinces</div><div class="fact-source">BPS, 2024</div></div>
+          <div class="fact-card"><div class="fact-value">1,340</div><div class="fact-label">Ethnic groups</div><div class="fact-source">BPS, 2010 census</div></div>
+          <div class="fact-card"><div class="fact-value">Rp16,420</div><div class="fact-label">Per US dollar</div><div class="fact-source">Bank Indonesia, Nov 2025</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <strong>How to use this portal:</strong> every section is reached from the navigation above. Tables sort when you click a column heading, the Regions table searches all 38 provinces, and the download buttons save the underlying figures as a CSV spreadsheet. Nothing on this site needs the internet — every figure, chart and page is in the files you opened.
+    </div>
+  </section>
+
+  <!-- ============ POPULATION ============ -->
+  <section class="page-section" id="section-population" aria-label="Population" hidden>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Age structure, 2024</h3>
+        <p class="card-sub">Share of the population in each age band. Indonesia is in its demographic dividend: 69% of people are of working age.</p>
+        <div id="age-groups"></div>
+        <p class="source">Source: Statistics Indonesia (BPS), population by age group 2024.</p>
+      </div>
+      <div class="card">
+        <h3>Demographic facts</h3>
+        <p class="card-sub">The vital statistics behind the headline number.</p>
+        <div class="fact-grid" id="demographics" style="grid-template-columns:1fr 1fr"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Population by year</h3>
+      <p class="card-sub">Total population in millions, 2015–2024.</p>
+      <canvas id="chart-population" data-height="260" role="img" aria-label="Bar chart of population rising from 255.6 million in 2015 to 281.6 million in 2024"></canvas>
+      <p class="source">Source: Statistics Indonesia (BPS), 2020 census and intercensal projections.</p>
+    </div>
+  </section>
+
+  <!-- ============ ECONOMY ============ -->
+  <section class="page-section" id="section-economy" aria-label="Economy" hidden>
+    <div class="tabs" data-tabs role="tablist" aria-label="Economy views">
+      <button class="tab-btn active" type="button" data-tab="growth" role="tab" aria-selected="true">Growth</button>
+      <button class="tab-btn" type="button" data-tab="sectors" role="tab" aria-selected="false">Sectors</button>
+      <button class="tab-btn" type="button" data-tab="spending" role="tab" aria-selected="false">Spending</button>
+    </div>
+    <div data-panel="growth">
+      <div class="card">
+        <h3>Real GDP growth, 2015–2024</h3>
+        <p class="card-sub">Annual change in real GDP, percent. Use the download button to take the series with you.</p>
+        <canvas id="chart-gdp-growth" data-height="280" role="img" aria-label="Line chart of real GDP growth 2015 to 2024"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), national accounts. <button class="btn ghost" type="button" data-download="gdp">Download GDP growth (CSV)</button></p>
+      </div>
+    </div>
+    <div data-panel="sectors" hidden>
+      <div class="card">
+        <h3>GDP by sector, 2024</h3>
+        <p class="card-sub">Share of GDP by industry, percent. Manufacturing leads, followed by trade and agriculture.</p>
+        <canvas id="chart-sectors-bar" role="img" aria-label="Horizontal bar chart of GDP shares by sector"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), GDP by industry 2024.</p>
+      </div>
+    </div>
+    <div data-panel="spending" hidden>
+      <div class="card">
+        <h3>GDP by expenditure, 2024</h3>
+        <p class="card-sub">Share of GDP by spending component, percent. Imports are shown as a negative share because they subtract from GDP.</p>
+        <canvas id="chart-expenditure" role="img" aria-label="Horizontal bar chart of GDP shares by expenditure"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), GDP by expenditure 2024.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRADE ============ -->
+  <section class="page-section" id="section-trade" aria-label="Trade" hidden>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Exports, 2019–2024</h3>
+        <p class="card-sub">Exports of goods, US$ billion.</p>
+        <canvas id="chart-trade" data-height="240" role="img" aria-label="Line chart of exports rising from 167.7 billion dollars in 2019 to 264.7 billion in 2024"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), foreign trade 2024.</p>
+      </div>
+      <div class="card">
+        <h3>Imports, 2019–2024</h3>
+        <p class="card-sub">Imports of goods, US$ billion.</p>
+        <canvas id="chart-trade-imports" data-height="240" role="img" aria-label="Line chart of imports from 171.3 billion dollars in 2019 to 233.7 billion in 2024"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), foreign trade 2024.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card"><h3>Top export commodities</h3><div id="exports-table"></div></div>
+      <div class="card"><h3>Largest trading partners</h3><div id="partners-table"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ REGIONS ============ -->
+  <section class="page-section" id="section-regions" aria-label="Regions" hidden>
+    <div class="card">
+      <div class="toolbar">
+        <input id="province-search" type="search" placeholder="Search provinces or capitals…" aria-label="Search provinces">
+        <select id="province-sort" aria-label="Sort provinces by">
+          <option value="pop">Largest population first</option>
+          <option value="density">Highest density first</option>
+          <option value="grdpPc">Highest GRDP per capita first</option>
+          <option value="name">Name A–Z</option>
+        </select>
+        <button class="btn" type="button" data-download="provinces">Download CSV</button>
+        <span class="count" id="province-count"></span>
+      </div>
+      <div id="province-table"></div>
+      <p class="source">Population: Statistics Indonesia (BPS), 2024. Area: BPS provincial profiles. GRDP per capita: BPS, 2024, current prices. Density is computed from population and area.</p>
+    </div>
+  </section>
+
+  <!-- ============ LABOUR ============ -->
+  <section class="page-section" id="section-labour" aria-label="Labour" hidden>
+    <div class="fact-grid" id="labour-facts" style="margin-bottom:16px"></div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Unemployment rate, 2020–2025</h3>
+        <p class="card-sub">Open unemployment rate, percent, February and August each year.</p>
+        <canvas id="chart-unemployment" data-height="260" role="img" aria-label="Line chart of unemployment falling from 7.07 percent in August 2020 to 4.76 percent in February 2025"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), Sakernas labour force survey.</p>
+      </div>
+      <div class="card">
+        <h3>Where people work, 2025</h3>
+        <p class="card-sub">Share of employment by sector, percent.</p>
+        <canvas id="chart-employment" data-height="260" role="img" aria-label="Donut chart of employment by sector, agriculture largest at 28.5 percent"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), Sakernas, February 2025.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card"><h3>Unemployment by province</h3><div id="province-unemployment"></div></div>
+      <div class="card"><h3>Provincial minimum wages</h3><div id="wages-table"></div></div>
+    </div>
+  </section>
+
+  <!-- ============ PRICES ============ -->
+  <section class="page-section" id="section-prices" aria-label="Prices" hidden>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Inflation, 2015–2024</h3>
+        <p class="card-sub">Consumer price inflation, December year-on-year, percent. The 2022 spike followed the subsidised fuel price rise.</p>
+        <canvas id="chart-inflation" data-height="260" role="img" aria-label="Line chart of inflation from 3.35 percent in 2015 to 1.57 percent in 2024, peaking at 5.51 percent in 2022"></canvas>
+        <p class="source">Source: Statistics Indonesia (BPS), consumer price index.</p>
+      </div>
+      <div class="card">
+        <h3>Key rates &amp; reserves</h3>
+        <p class="card-sub">The monetary numbers that sit behind prices.</p>
+        <div class="fact-grid" id="key-rates" style="grid-template-columns:1fr 1fr"></div>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card"><h3>Everyday prices</h3><div id="everyday-prices"></div></div>
+      <div class="card"><h3>Regulated prices</h3><div id="administered-prices"></div></div>
+    </div>
+    <div class="card">
+      <h3>What is in the CPI basket?</h3>
+      <div id="cpi-groups"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>About IndoStat</h3>
+      <p>IndoStat is an independent statistics portal built to make Indonesia's official numbers easy to find, read and use. It is not affiliated with Statistics Indonesia (BPS), Bank Indonesia or any government body.</p>
+      <p>Every figure on this site is labelled with its source and year. Figures are rounded for display; consult the source publication for exact values.</p>
+    </div>
+    <div>
+      <h3>Methodology</h3>
+      <ul>
+        <li>Population: BPS census and intercensal projections.</li>
+        <li>GDP: BPS national accounts, current and constant 2010 prices.</li>
+        <li>Prices: BPS consumer price index (base 2022 = 100).</li>
+        <li>Labour: BPS Sakernas survey, February and August rounds.</li>
+        <li>Trade: BPS foreign trade statistics, customs basis.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Sources</h3>
+      <ul id="source-list"></ul>
+    </div>
+    <div class="footer-bottom">
+      IndoStat · Portal Statistik Indonesia · Built as a static site — no tracking, no cookies, no network requests. Figures compiled from public releases; see Methodology. Last updated <span id="updated-date-2">26 November 2026</span>.
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
